@@ -1,0 +1,11 @@
+{
+    "name": "GOOMBO",
+    "short_name": "GOOMBO",
+    "description": "Les petits bara sont ici.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f6fbf7",
+    "theme_color": "#128a3e",
+    "icons": [{ "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" }],
+    "lang": "fr"
+}

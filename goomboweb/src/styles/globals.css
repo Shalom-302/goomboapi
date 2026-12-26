@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+/* Identity of GOOMBO: the green of the mobile app (app_theme.dart) on a faintly
+   green paper. Usable as bg-brand, text-ink, border-line...
+   Colours change HERE, never as hex codes inside a component. */
+@theme {
+    --color-paper: #f6fbf7;        /* page background */
+    --color-surface: #ffffff;      /* cards, panels */
+    --color-soft: #e9f4ec;         /* hover, quiet fills */
+    --color-line: #dcebdf;         /* borders */
+    --color-ink: #0b2414;          /* titles and body text */
+    --color-muted: #5b6b65;        /* secondary text */
+    --color-brand: #128a3e;        /* buttons and accents */
+    --color-brand-dark: #0b6b2e;   /* hover on brand */
+    --color-on-brand: #ffffff;     /* text on brand */
+
+    --font-body: var(--font-inter, "Inter"), -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --font-display: var(--font-display-face, var(--font-inter, "Inter")), -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+    --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(0 0 0 / 0.16);
+    --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.05), 0 18px 40px -18px rgb(0 0 0 / 0.26);
+}
+
+@utility scrollbar-hide {
+    &::-webkit-scrollbar {
+        display: none;
+    }
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+html,
+body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-display);
+}
+
+*,
+*::before,
+*::after {
+    border-color: var(--color-line);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type="number"] {
+    -moz-appearance: textfield;
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "goombo",
+  "brand": "GOOMBO",
+  "tagline": "Les petits bara sont ici.",
+  "domain": "goombo.kortex.sbs",
+  "owner": "shalom-302",
+  "repo": "goomboapi",
+  "org": "ci.goombo",
+  "country_code": "225",
+  "ports": {
+    "api": 8197,
+    "postgres": 5597,
+    "minio": 9294,
+    "minio_console": 9295
+  },
+  "created": "2026-12-26",
+  "parents": [
+    "estora",
+    "foody"
+  ],
+  "genome_version": "1.1.0"
+}
